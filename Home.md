@@ -20,4 +20,4 @@ See code for detentions to define.
 
 ## Explenation
 
-Hall sensor pulls data pin to ground when magnet close. A falling edge interrupt routine is ran that saves the time of the pulse. Once per loop the program senses whether the ISR was run and if so calculates a new speed.
+Hall sensor pulls data pin to ground when magnet close. A falling edge interrupt routine is ran that saves the time of the pulse. Once per loop the program senses whether the ISR was run and if so calculates a new speed. Note that program must loop at least once per revolution so that pulse is counted and speed calculated. Therefore code that hangs the program is not suitable.
